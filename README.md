@@ -49,6 +49,6 @@ For a temporary classroom presentation session (change `APP_ROOM_ID` per class a
 - `index.html` — All views (Entry, Game, End Screen, Presenter View) and round-specific takeover overlays.
 - `styles.css` — Civic/judicial responsive design system, dark interrogation mode for Round 3 → 4, zero-spoiler option styling, and takeover animations.
 - `firebase-config.js` — Firebase Realtime Database config placeholders & session room ID.
-- `js/data.js` — All 7 escalation rounds, balanced options, micro-debrief cards, and presenter talking points.
-- `js/sync.js` — Firebase live sync with seamless `localStorage` + `BroadcastChannel` fallback & class analytics.
-- `js/app.js` — Core game loop, timers, speed/streak scoring, haptic & takeover effects, and leaderboard UI.
+- `data.js` — All 7 escalation rounds, balanced options, micro-debrief cards, and presenter talking points.
+- `sync.js` — Firebase live sync with seamless `localStorage` + `BroadcastChannel` fallback & class analytics.
+- `app.js` — Core game loop, timers, speed/streak scoring, haptic & takeover effects, and leaderboard UI.
