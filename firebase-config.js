@@ -1,20 +1,15 @@
 /**
- * Firebase Realtime Database Configuration (Optional — for live class syncing)
- * ---------------------------------------------------------------------------
- * Leave the placeholder strings below as-is to run in offline localStorage mode.
- * To enable live 30+ student syncing to the Projector Leaderboard:
- *   1. Create a free Firebase project at https://console.firebase.google.com/
- *   2. Enable "Realtime Database" (start in test mode or add rules from README.md)
- *   3. Register a Web App and paste your firebaseConfig values below.
+ * Firebase Realtime Database Configuration (LIVE classroom syncing)
  */
 window.APP_FIREBASE_CONFIG = {
-  apiKey: "YOUR_FIREBASE_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  databaseURL: "https://YOUR_PROJECT_ID-default-rtdb.firebaseio.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT_ID.appspot.com",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyCLtgBHn95s3kqjVPSOYLt1vh1N0xsY6Cc",
+  authDomain: "digital-arrest-trap.firebaseapp.com",
+  databaseURL: "https://digital-arrest-trap-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "digital-arrest-trap",
+  storageBucket: "digital-arrest-trap.firebasestorage.app",
+  messagingSenderId: "319003595540",
+  appId: "1:319003595540:web:2874cd9585f5a0c35ce801",
+  measurementId: "G-KQFGKQ4NC7"
 };
 
 /**
@@ -26,4 +21,4 @@ window.APP_ROOM_ID = "icc-article21-session-1";
 /**
  * Presenter View PIN (change this to your own secret code before presenting).
  */
-window.APP_PRESENTER_PIN = "1930";
+window.APP_PRESENTER_PIN = "0212";

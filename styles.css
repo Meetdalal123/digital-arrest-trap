@@ -192,6 +192,7 @@ body.dark-interrogation .stress-vignette {
   gap: 10px;
   padding: 11px 16px;
   background: rgba(9, 13, 20, 0.92);
+  -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border);
 }
@@ -527,7 +528,7 @@ body.dark-interrogation .stress-vignette {
   background: #06090e;
   color: #f8fafc;
   font-family: var(--font-mono);
-  font-size: 14.5px;
+  font-size: 16px;
   outline: none;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
@@ -1716,7 +1717,7 @@ body.dark-interrogation .vf { border-color: #ef4444; width: 16px; height: 16px; 
 .r3-sub { margin: 0; font-size: 12.5px; color: #cbd5e1; }
 
 /* R4 Stamp */
-.takeover-r4 { background: rgba(2, 4, 8, 0.78); backdrop-filter: blur(2px); }
+.takeover-r4 { background: rgba(2, 4, 8, 0.78); -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); }
 .r4-stamp-wrap { position: relative; text-align: center; }
 .r4-ring { position: absolute; top: 50%; left: 50%; width: 140px; height: 140px; border-radius: 50%; border: 4px solid rgba(239, 68, 68, 0.85); transform: translate(-50%, -50%) scale(0.4); opacity: 0; animation: shockRing 0.55s ease-out 0.16s forwards; }
 @keyframes shockRing { 0% { opacity: 0.9; transform: translate(-50%, -50%) scale(0.5); } 100% { opacity: 0; transform: translate(-50%, -50%) scale(2.8); } }
@@ -1736,7 +1737,7 @@ body.dark-interrogation .vf { border-color: #ef4444; width: 16px; height: 16px; 
 .r5-sms-head { display: flex; justify-content: space-between; font-size: 11px; font-weight: 900; color: #b91c1c; letter-spacing: 0.05em; margin-bottom: 8px; }
 .r5-sms-body { margin: 0 0 10px; font-size: 13.5px; line-height: 1.5; }
 .r5-sms-foot { font-size: 11.5px; font-weight: 800; color: #b91c1c; border-top: 1px solid #fecaca; padding-top: 8px; }
-.r5-drain-panel { width: min(100%, 440px); background: #080405; border: 1.5px solid #ef4444; border-radius: var(--radius-md); padding: 18px; text-align: center; color: #f8fafc; margin: 0 auto; }
+.r5-drain-panel { width: min(100%, 440px); background: #080405; border: 1.5px solid #ef4444; border-radius: var(--radius-md); padding: 18px; text-align: center; color: #f8fafc; margin: 0 auto; animation: alertStrokePulse 0.45s ease-in-out infinite alternate; }
 .r5-drain-label { font-size: 10.5px; font-weight: 800; letter-spacing: 0.12em; color: #fca5a5; margin-bottom: 4px; }
 .r5-drain-amount { font-size: 46px; font-weight: 900; color: #ef4444; line-height: 1.05; margin-bottom: 10px; }
 .r5-drain-bar { height: 8px; border-radius: 999px; background: #260c0f; overflow: hidden; margin-bottom: 10px; }
@@ -1744,10 +1745,9 @@ body.dark-interrogation .vf { border-color: #ef4444; width: 16px; height: 16px; 
 .r5-tx-log { text-align: left; margin: 0 0 10px; padding: 8px 10px; border-radius: 6px; background: #040203; border: 1px solid rgba(239, 68, 68, 0.38); font-size: 10.5px; line-height: 1.5; color: #fca5a5; min-height: 52px; }
 .r5-tx-log div { animation: viewFade 0.14s ease; }
 .r5-drain-sub { font-size: 10.5px; color: #fca5a5; letter-spacing: 0.08em; }
-.r5-drain-panel { animation: alertStrokePulse 0.45s ease-in-out infinite alternate; }
 
 /* R6 Lock Screen */
-.takeover-r6 { background: rgba(15, 23, 36, 0.94); backdrop-filter: blur(8px); gap: 14px; }
+.takeover-r6 { background: rgba(15, 23, 36, 0.94); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); gap: 14px; }
 .r6-lock-top { display: inline-flex; align-items: center; gap: 8px; color: #fbbf24; font-size: 11px; font-weight: 800; letter-spacing: 0.1em; }
 .r6-card { max-width: 390px; width: 100%; background: #141008; color: #f8fafc; border: 2px solid #f59e0b; border-radius: var(--radius-lg); padding: 26px 22px; text-align: center; box-shadow: 0 0 60px rgba(245, 158, 11, 0.25); }
 .r6-badge { display: inline-block; font-size: 11px; font-weight: 900; letter-spacing: 0.12em; padding: 5px 12px; border-radius: 999px; background: #f59e0b; color: #0b0e14; margin-bottom: 10px; }
@@ -1778,6 +1778,7 @@ body.dark-interrogation .vf { border-color: #ef4444; width: 16px; height: 16px; 
   justify-content: center;
   padding: 18px;
   background: rgba(3, 5, 10, 0.96);
+  -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
   overflow-y: auto;
   animation: overlayFade 0.2s ease;

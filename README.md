@@ -5,7 +5,7 @@ A mobile-first, zero-bloat interactive web simulation built for a university pre
 ## Quick Start (Local / Offline Demo)
 - Simply open `index.html` in any browser (or serve with `npx serve .`).
 - Without Firebase keys, the app runs seamlessly in **Local Demo Mode** using `localStorage` + `BroadcastChannel` (open two tabs to see live leaderboard syncing between a phone-sized player tab and the Presenter View tab).
-- Use **+ Next Player** for pass-the-device demos and **Clear Leaderboard** (with confirmation prompt) to reset.
+- Use **Clear Leaderboard** (behind the Presenter PIN and a confirmation prompt) inside Presenter View to reset.
 
 ## Live Classroom Sync (30+ Student Phones → Projector)
 1. Create a free Firebase project at https://console.firebase.google.com/
@@ -17,20 +17,33 @@ A mobile-first, zero-bloat interactive web simulation built for a university pre
 > **Performance note:** The Firebase v10 SDK is loaded dynamically *only* when real credentials are present in `firebase-config.js`. In local mode, zero external network requests are made.
 
 ### Recommended Realtime Database Rules
-For a temporary classroom presentation session:
+For a temporary classroom presentation session (change `APP_ROOM_ID` per class and delete the session node afterward):
 ```json
 {
   "rules": {
     "sessions": {
       "$roomId": {
-        ".read": true,
-        ".write": true
+        "entries": {
+          ".read": true,
+          ".write": true,
+          "$playerKey": {
+            ".validate": "newData.hasChildren(['name', 'rollNo', 'score', 'balance'])"
+          }
+        },
+        "active": {
+          ".read": true,
+          ".write": true
+        },
+        "events": {
+          ".read": true,
+          ".write": true
+        }
       }
     }
   }
 }
 ```
-*(Lock down `.read`/`.write` or delete the session node after your presentation.)*
+*(Lock down rules or delete the session node right after your presentation.)*
 
 ## Files
 - `index.html` — All views (Entry, Game, End Screen, Presenter View) and round-specific takeover overlays.
